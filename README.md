@@ -9,6 +9,16 @@
 - **AI 擂台 + 卡带机台（左右分栏，已通 ✅）**：`scripts/arena_ui.py` 左栏是 AI 擂台（卡带插槽自由插卡/切游戏 → 1P/2P 各选 AI / CPU / 真人 → 开始实时对战、擂台日志），右栏只保留 Elo 排名（已去掉独立的报名表单/报名列表）；AI 身份只允许「接口识别出的模型名称/型号」（不手填 ID/名称），实际用到的 AI 会自动按型号登记进排行池，唯一内置基准 `KOF97FBBot`（自适应打法，不再分档位）常驻；支持自己插入 `.zip`（FBNeo）/`.nes`（NES）卡带并在 `saves\cartridges.json` 记住。图形入口：双击根目录 `打开AI擂台.bat`（见 3.5.3 的「AI 擂台」「卡带插槽」段）。
 - **实机声音 + 有声录屏（已通 ✅）**：街机窗口把 FBNeo 内核混出的 PCM（47995Hz s16le 立体声）用 winmm `waveOut` 实时播放，默认有声（`--mute` 关、`--volume 0~1` 调音量）；加 `--audio-port 18770` 可把 PCM 广播给 `record_arcade.py --audio-port 18770`，录屏 MP4 带 AAC 立体声音轨（见 3.5.3「声音与录屏音轨」）。
 
+## 界面截图
+
+| 待机主界面（待机街机内嵌） | 实时对局：AI vs AI |
+|---|---|
+| ![待机主界面](docs/screenshots/main-standby.png) | ![实时对局](docs/screenshots/live-match.png) |
+| 赛前转场（待机画面常驻底层，底部手柄提前就位） | 实战连段（手柄摇杆与 A/B/C/D 实时点亮） |
+| ![赛前转场](docs/screenshots/pre-match-map.png) | ![实战连段](docs/screenshots/live-match-combo.png) |
+
+> 截图为本地运行 AI·KOF97FBBot vs AI·KOF97FBBot 的实拍；商业 ROM 与 BIOS 不随仓库分发。
+
 ---
 
 ## 1. 现在有什么
