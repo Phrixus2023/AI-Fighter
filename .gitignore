@@ -1,0 +1,21 @@
+# 虚拟环境与第三方内核/模拟器（可重新下载/创建，不入库）
+.venv/
+tools/NeoGeoLauncher/
+vendor/*.zip
+vendor/2048_libretro.dll
+vendor/fbneo/fbneo_libretro.dll*
+vendor/nes/*.dll
+
+# 商业 ROM / BIOS 不入库（请自备并放在 roms/ 或根目录）
+/*.zip
+/*.7z
+roms/*.zip
+roms/*.7z
+# NES ROM 也属第三方游戏数据，不入库（Super Tilt Bro 可在官网 shares 重新获取）
+roms/**/*.nes
+
+# 运行产物
+out/
+saves/
+__pycache__/
+*.pyc
